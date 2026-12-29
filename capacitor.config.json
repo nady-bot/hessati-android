@@ -1,0 +1,6 @@
+{
+  "appId": "com.hessati.app",
+  "appName": "حصتي",
+  "webDir": "dist",
+  "plugins": {"SystemBars": {"insetsHandling": "disable", "style": "DARK"}}
+}
